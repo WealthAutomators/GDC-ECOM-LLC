@@ -37,35 +37,37 @@ export function Navbar() {
       <Container>
         <div
           className={cn(
-            "relative grid grid-cols-[1fr_auto_1fr] items-center transition-all duration-300",
+            "grid grid-cols-[1fr_auto_1fr] items-center transition-all duration-300",
             scrolled ? "h-14 lg:h-14" : "h-16 lg:h-[72px]"
           )}
         >
-          {/* Left nav */}
-          <nav className="hidden items-center gap-1 lg:flex">
-            {navigationLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="px-3 py-2 text-[13px] font-medium tracking-wide text-foreground/70 transition-colors hover:text-foreground"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
+          {/* Left: desktop links / mobile menu */}
+          <div className="flex items-center justify-self-start">
+            <nav className="hidden items-center gap-1 lg:flex">
+              {navigationLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="px-3 py-2 text-[13px] font-medium tracking-wide text-foreground/70 transition-colors hover:text-foreground"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
 
-          <Button
-            variant="ghost"
-            size="icon"
-            className="h-9 w-9 justify-self-start lg:hidden"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label={mobileOpen ? "Close menu" : "Open menu"}
-          >
-            {mobileOpen ? <X className="h-[18px] w-[18px]" /> : <Menu className="h-[18px] w-[18px]" />}
-          </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="h-9 w-9 lg:hidden"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            >
+              {mobileOpen ? <X className="h-[18px] w-[18px]" /> : <Menu className="h-[18px] w-[18px]" />}
+            </Button>
+          </div>
 
           {/* Center logo */}
-          <Link href="/" className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+          <Link href="/" className="justify-self-center">
             <Image
               src="/logo/logo.svg"
               alt={company.name}
@@ -80,7 +82,7 @@ export function Navbar() {
           </Link>
 
           {/* Right icons */}
-          <div className="flex items-center justify-end gap-0.5 sm:gap-1">
+          <div className="flex items-center justify-self-end gap-0.5 sm:gap-1">
             <Button
               variant="ghost"
               size="icon"
