@@ -1,21 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-  --primary: #0f766e;
+  --background: #ffffff;
+  --foreground: #111827;
+  --primary: #111827;
   --primary-foreground: #ffffff;
-  --secondary: #facc15;
-  --secondary-foreground: #0f172a;
-  --accent: #facc15;
-  --accent-foreground: #0f172a;
-  --teal: #0891b2;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  --border: #e2e8f0;
-  --ring: #0f766e;
+  --secondary: #2563eb;
+  --secondary-foreground: #ffffff;
+  --accent: #f59e0b;
+  --accent-foreground: #ffffff;
+  --muted: #f7f8fa;
+  --muted-foreground: #6b7280;
+  --border: #e5e7eb;
+  --ring: #2563eb;
   --card: #ffffff;
-  --radius: 14px;
+  --radius: 10px;
 }
 
 @theme inline {
@@ -27,21 +26,31 @@
   --color-secondary-foreground: var(--secondary-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-teal: var(--teal);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-card: var(--card);
   --font-sans: var(--font-inter);
-  --radius-lg: 14px;
-  --radius-xl: 14px;
+  --font-heading: var(--font-outfit);
+  --radius-lg: 10px;
+  --radius-xl: 12px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-outfit), var(--font-inter), system-ui, sans-serif;
+  letter-spacing: -0.02em;
 }
 
 @keyframes accordion-down {

@@ -3,15 +3,11 @@ import { NavLink } from "@/types";
 export const navigationLinks: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
-  { label: "Categories", href: "/categories" },
-  { label: "Featured", href: "/best-sellers" },
-  { label: "Deals", href: "/shop?sale=true" },
-  { label: "New Arrivals", href: "/new-arrivals" },
-  { label: "Brands", href: "/shop" },
-  { label: "Contact", href: "/contact" },
+  { label: "Collections", href: "/categories" },
+  { label: "New", href: "/new-arrivals" },
 ];
 
-export const announcementText = "Free Shipping On Orders Over $75";
+export const announcementText = "";
 
 export const utilityBarLinks = [
   { label: "Free Shipping on Orders Over $75", href: "/shipping" },
@@ -20,23 +16,21 @@ export const utilityBarLinks = [
 ];
 
 export const footerLinks = {
-  marketplace: [
+  shop: [
     { label: "Shop All", href: "/shop" },
-    { label: "Categories", href: "/categories" },
+    { label: "Collections", href: "/categories" },
     { label: "Electronics", href: "/categories/electronics" },
-    { label: "Home & Kitchen", href: "/categories/home-kitchen" },
-    { label: "Beauty", href: "/categories/beauty" },
-    { label: "Deals", href: "/shop?sale=true" },
+    { label: "Kitchen", href: "/categories/kitchen" },
+    { label: "Home", href: "/categories/home" },
     { label: "New Arrivals", href: "/new-arrivals" },
-    { label: "Featured", href: "/best-sellers" },
+    { label: "Best Sellers", href: "/best-sellers" },
   ],
-  customerService: [
+  support: [
     { label: "Contact Us", href: "/contact" },
     { label: "Track Order", href: "/track-order" },
     { label: "FAQs", href: "/faq" },
     { label: "Shipping Policy", href: "/shipping" },
     { label: "Returns", href: "/returns" },
-    { label: "Support", href: "/contact" },
   ],
   policies: [
     { label: "Privacy Policy", href: "/privacy" },
@@ -44,7 +38,14 @@ export const footerLinks = {
     { label: "Refund Policy", href: "/refund" },
     { label: "About Us", href: "/about" },
   ],
+  contact: [
+    { label: "Email Us", href: "/contact" },
+  ],
 };
+
+/** @deprecated — kept for any legacy imports */
+export const marketplace = footerLinks.shop;
+export const customerService = footerLinks.support;
 
 export const paymentMethods = [
   { name: "Visa", icon: "/payments/visa.svg" },

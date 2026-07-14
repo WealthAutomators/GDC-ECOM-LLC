@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/navbar/site-header";
 import { Footer } from "@/components/footer/footer";
@@ -11,7 +11,12 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://saiholdingllc.com";
+const outfit = Outfit({
+  variable: "--font-outfit",
+  subsets: ["latin"],
+});
+
+const siteUrl = "https://gdcecomllc.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -48,6 +53,7 @@ const organizationSchema = {
     streetAddress: company.address.street,
     addressLocality: company.address.city,
     addressRegion: company.address.state,
+    postalCode: company.address.zip,
     addressCountry: company.address.country,
   },
   sameAs: [
@@ -64,8 +70,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-background">
+    <html lang="en" className={`${inter.variable} ${outfit.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-background font-sans">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}

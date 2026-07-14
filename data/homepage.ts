@@ -8,13 +8,13 @@ export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything You Love. All In One Store.",
+    headline: "Less Clutter.\nMore Living.",
     description:
-      "Discover electronics, home essentials, beauty products, toys, sports gear and more.",
+      "Premium products thoughtfully selected for modern homes, workspaces and everyday life.",
     ctaText: "Shop Now",
     ctaLink: "/shop",
-    secondaryCtaText: "Explore Deals",
-    secondaryCtaLink: "/shop?sale=true",
+    secondaryCtaText: "Explore Collection",
+    secondaryCtaLink: "/categories",
   },
 ];
 
@@ -22,8 +22,8 @@ export const features: Feature[] = [
   {
     id: "1",
     icon: "star",
-    title: "Premium Quality",
-    description: "Every product is carefully selected for quality, value, and lasting reliability.",
+    title: "Thoughtful Curation",
+    description: "Every product is selected for quality, design, and lasting everyday value.",
   },
   {
     id: "2",
@@ -48,31 +48,24 @@ export const features: Feature[] = [
 export const featuredCollections = [
   {
     id: "1",
-    title: "Tech & Electronics",
-    subtitle: "Audio, gadgets & smart gear",
-    href: "/categories/electronics",
-    image: "/categories/electronics.jpg",
+    title: "Modern Home",
+    subtitle: "Spaces that feel calm and intentional",
+    href: "/categories/home",
+    image: "/categories/home.jpg",
   },
   {
     id: "2",
-    title: "Home & Kitchen",
-    subtitle: "Essentials for everyday living",
-    href: "/categories/home-kitchen",
-    image: "/categories/home-kitchen.jpg",
+    title: "Work Essentials",
+    subtitle: "Tools for focused, beautiful work",
+    href: "/categories/office",
+    image: "/categories/office.jpg",
   },
   {
     id: "3",
-    title: "Beauty & Wellness",
-    subtitle: "Skincare & self-care favorites",
-    href: "/categories/beauty",
-    image: "/categories/beauty.jpg",
-  },
-  {
-    id: "4",
-    title: "Play & Learn",
-    subtitle: "Toys, games & educational fun",
-    href: "/categories/toys-games",
-    image: "/categories/toys-games.jpg",
+    title: "Daily Favorites",
+    subtitle: "The pieces you reach for every day",
+    href: "/shop",
+    image: "/categories/kitchen.jpg",
   },
 ];
 
@@ -82,20 +75,20 @@ export const homepageDealsSlugs = [
   "wireless-earbuds",
   "electric-kettle",
   "air-fryer",
-  "dog-bed",
+  "linen-duvet-cover",
   "bath-towel-set",
-  "sunglasses-classic",
+  "wireless-charger-stand",
 ] as const;
 
 export const homepageTrendingSlugs = [
   "wireless-earbuds",
   "bluetooth-speaker",
-  "air-fryer",
-  "kids-learning-tablet",
+  "ceramic-dinner-plates",
   "yoga-mat",
-  "gaming-headset",
-  "vitamin-c-serum-set",
   "standing-desk-lamp",
+  "cashmere-scarf",
+  "portable-blender",
+  "stoneware-planter",
 ] as const;
 
 export const homepageBestsellerSlugs = [
@@ -103,40 +96,38 @@ export const homepageBestsellerSlugs = [
   "bluetooth-speaker",
   "bath-towel-set",
   "yoga-mat",
-  "kids-learning-tablet",
+  "air-fryer",
   "coffee-grinder",
   "dog-bed",
   "electric-kettle",
 ] as const;
 
 export const homepageFeaturedSlugs = [
+  "linen-duvet-cover",
   "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
+  "ceramic-dinner-plates",
   "standing-desk-lamp",
   "air-fryer",
+  "cashmere-scarf",
   "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "stoneware-planter",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
-  "rgb-gaming-keyboard",
-  "controller-charging-dock",
+  "linen-duvet-cover",
+  "matte-phone-stand",
+  "oak-cutlery-set",
+  "brass-desk-organizer",
+  "silk-pillowcase-set",
+  "hiking-daypack",
 ] as const;
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Everything You Need For Everyday Living",
+  title: "Designed Around Real Life.",
   description:
-    "Explore thousands of products across every category with quality you can trust.",
-  buttonText: "Browse Collection",
+    "Quality products that fit seamlessly into your everyday routine.",
+  buttonText: "Discover More",
   buttonLink: "/shop",
   image: "/banners/featured.jpg",
 };
@@ -144,7 +135,7 @@ export const promotionalBanner: PromoBanner = {
 export const featuredCollection = {
   title: "Featured Products",
   description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one place.",
+    "Hand-picked favorites across electronics, home, beauty, and more.",
   bannerImage: "/banners/featured.jpg",
   categorySlug: "electronics",
 };
@@ -152,15 +143,15 @@ export const featuredCollection = {
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
   { label: "Electronics", slug: "electronics" },
-  { label: "Home & Kitchen", slug: "home-kitchen" },
+  { label: "Kitchen", slug: "kitchen" },
+  { label: "Home", slug: "home" },
   { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
 ];
 
 export const newsletter = {
-  title: "Stay Updated With Our Best Deals",
+  title: "Stay Updated.",
   description:
-    "Subscribe for exclusive promotions, discounts and new arrivals.",
+    "Receive exclusive product launches and seasonal offers.",
   placeholder: "Enter your email address",
   buttonText: "Subscribe",
 };
@@ -174,16 +165,24 @@ export const sortOptions = [
 ];
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "Made for how you live.",
   description:
-    "SAI HOLDING LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on quality, reliability, and a smooth shopping experience from browsing to checkout.",
+    "GDC ECOM LLC curates quiet, enduring products for modern homes and workspaces. We believe beauty belongs in the everyday — in the mug you reach for each morning, the lamp on your desk, the tools that make life feel a little more intentional.",
   checklist: [
-    "Wide selection across 13+ categories",
-    "Competitive prices on everyday essentials",
+    "Curated selection across every category",
+    "Design-led products at everyday prices",
     "Fast, reliable shipping nationwide",
     "Dedicated customer support team",
   ],
-  buttonText: "Learn More About Us",
+  buttonText: "Our Story",
   buttonLink: "/about",
   image: "/banners/about.jpg",
+};
+
+export const lifestyleBanner = {
+  title: "Designed Around Real Life.",
+  description: "Quality products that fit seamlessly into your everyday routine.",
+  buttonText: "Discover More",
+  buttonLink: "/shop",
+  image: "/banners/featured.jpg",
 };

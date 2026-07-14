@@ -1,15 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
-  <rect width="180" height="180" rx="44" fill="#0F766E"/>
-  <text
-    x="90"
-    y="80"
-    text-anchor="middle"
-    dominant-baseline="middle"
-    fill="#FFFFFF"
-    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    font-size="64"
-    font-weight="800"
-    letter-spacing="-2"
-  >SH</text>
-  <rect x="48" y="126" width="84" height="11" rx="5.5" fill="#FACC15"/>
+  <rect width="180" height="180" rx="40" fill="#FFFFFF"/>
+  <circle cx="90" cy="90" r="58" stroke="#111827" stroke-width="8" fill="none"/>
+  <path d="M90 42 A48 48 0 1 0 126 106 H90 V72" stroke="#111827" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="126" cy="106" r="8" fill="#2563EB"/>
 </svg>

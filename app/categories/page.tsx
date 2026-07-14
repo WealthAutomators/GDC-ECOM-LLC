@@ -7,7 +7,7 @@ import { Container } from "@/components/ui/container";
 export const metadata = {
   title: "Shop by Category",
   description:
-    "Browse every category at SAI HOLDING LLC — electronics, home & kitchen, beauty, toys, sports, pet supplies and more.",
+    "Browse every category at GDC ECOM LLC — electronics, kitchen, home, beauty, sports, and more.",
 };
 
 export default function CategoriesPage() {

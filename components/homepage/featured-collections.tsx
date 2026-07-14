@@ -2,48 +2,51 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
 import { featuredCollections } from "@/data/homepage";
 import { Container } from "@/components/ui/container";
-import { SectionHeading } from "@/components/ui/section-heading";
 
 export function FeaturedCollections() {
   return (
-    <section className="py-10 md:py-14">
+    <section className="py-20 md:py-28">
       <Container>
-        <SectionHeading
-          title="Featured Collections"
-          subtitle="Curated edits across the categories our customers love most."
-          centered
-        />
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
-          {featuredCollections.map((collection) => (
-            <Link
+        <div className="mb-12 text-center md:mb-16">
+          <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
+            Featured Collections
+          </h2>
+          <p className="mx-auto mt-3 max-w-md text-muted-foreground">
+            Three ways to live with less clutter and more intention.
+          </p>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-3 md:gap-6">
+          {featuredCollections.map((collection, i) => (
+            <motion.div
               key={collection.id}
-              href={collection.href}
-              className="group relative overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.5, delay: i * 0.08 }}
             >
-              <div className="relative aspect-[4/5] overflow-hidden">
-                <Image
-                  src={collection.image}
-                  alt={collection.title}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/85 via-primary/25 to-transparent transition-opacity duration-300 group-hover:from-primary/90" />
-                <div className="absolute inset-x-0 bottom-0 p-4 md:p-5">
-                  <h3 className="text-base font-semibold text-white drop-shadow md:text-lg">
-                    {collection.title}
-                  </h3>
-                  <p className="mt-0.5 text-xs text-white/85 md:text-sm">{collection.subtitle}</p>
-                  <span className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-secondary">
-                    Shop now
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
-                  </span>
+              <Link href={collection.href} className="group block">
+                <div className="relative aspect-[3/4] overflow-hidden bg-muted">
+                  <Image
+                    src={collection.image}
+                    alt={collection.title}
+                    fill
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
+                    <h3 className="font-heading text-2xl font-semibold tracking-tight text-white md:text-3xl">
+                      {collection.title}
+                    </h3>
+                    <p className="mt-2 text-sm text-white/80">{collection.subtitle}</p>
+                  </div>
                 </div>
-              </div>
-            </Link>
+              </Link>
+            </motion.div>
           ))}
         </div>
       </Container>

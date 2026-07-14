@@ -1,47 +1,34 @@
 "use client";
 
-import { useState } from "react";
-import { bestSellerTabs, homepageBestsellerSlugs } from "@/data/homepage";
-import { getBestsellerProducts, getProductsBySlugs } from "@/data/products";
+import { homepageBestsellerSlugs } from "@/data/homepage";
+import { getProductsBySlugs } from "@/data/products";
 import { Container } from "@/components/ui/container";
-import { SectionHeading } from "@/components/ui/section-heading";
 import { ProductCard } from "@/components/product/product-card";
-import { cn } from "@/lib/utils";
+import Link from "next/link";
 
 export function BestSellers() {
-  const [activeTab, setActiveTab] = useState("all");
-  const curatedBestsellers = getProductsBySlugs(homepageBestsellerSlugs);
-  const bestsellers = getBestsellerProducts();
-
-  const filtered =
-    activeTab === "all"
-      ? curatedBestsellers
-      : bestsellers.filter((p) => p.categorySlug === activeTab).slice(0, 4);
+  const products = getProductsBySlugs(homepageBestsellerSlugs);
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="bg-muted/30 py-20 md:py-28">
       <Container>
-        <SectionHeading title="Top Rated Products" viewMoreLink="/best-sellers" />
-
-        <div className="mb-8 flex flex-wrap gap-2">
-          {bestSellerTabs.map((tab) => (
-            <button
-              key={tab.slug}
-              onClick={() => setActiveTab(tab.slug)}
-              className={cn(
-                "rounded-full px-5 py-2 text-sm font-medium transition-colors",
-                activeTab === tab.slug
-                  ? "bg-primary text-white"
-                  : "bg-muted text-muted-foreground hover:text-foreground"
-              )}
-            >
-              {tab.label}
-            </button>
-          ))}
+        <div className="mb-12 flex items-end justify-between gap-4 md:mb-16">
+          <div>
+            <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
+              Best Sellers
+            </h2>
+            <p className="mt-3 text-muted-foreground">Customer favorites, quietly exceptional.</p>
+          </div>
+          <Link
+            href="/best-sellers"
+            className="hidden text-sm font-medium text-foreground/70 transition-colors hover:text-foreground sm:block"
+          >
+            View all
+          </Link>
         </div>
 
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
-          {filtered.map((product) => (
+          {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>

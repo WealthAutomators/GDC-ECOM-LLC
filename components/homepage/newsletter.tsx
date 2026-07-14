@@ -5,6 +5,7 @@ import { newsletter } from "@/data/homepage";
 import { Container } from "@/components/ui/container";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
 
 export function Newsletter() {
   const [email, setEmail] = useState("");
@@ -19,32 +20,31 @@ export function Newsletter() {
   };
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="bg-white py-20 md:py-28">
       <Container>
-        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0F766E] via-[#0E6E66] to-[#0B5952] px-6 py-12 text-center md:px-16 md:py-16">
-          <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/5" />
-          <div className="absolute -bottom-10 -left-10 h-32 w-32 rounded-full bg-secondary/15" />
-          <div className="relative">
-            <h2 className="text-2xl font-semibold tracking-tight text-white md:text-3xl">{newsletter.title}</h2>
-            <p className="mx-auto mt-3 max-w-lg text-white/85">{newsletter.description}</p>
-            {submitted ? (
-              <p className="mt-8 text-sm font-semibold text-secondary">Thank you for subscribing!</p>
-            ) : (
-              <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
-                <Input
-                  type="email"
-                  placeholder={newsletter.placeholder}
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  className="flex-1 rounded-lg border-white/20 bg-white/10 text-white placeholder:text-white/50 backdrop-blur-sm"
-                />
-                <Button type="submit" size="lg" variant="accent" className="shrink-0">
-                  {newsletter.buttonText}
-                </Button>
-              </form>
-            )}
-          </div>
+        <Separator className="mb-16 bg-border" />
+        <div className="mx-auto max-w-lg text-center">
+          <h2 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
+            {newsletter.title}
+          </h2>
+          <p className="mt-4 text-muted-foreground">{newsletter.description}</p>
+          {submitted ? (
+            <p className="mt-8 text-sm font-medium text-foreground">Thank you for subscribing.</p>
+          ) : (
+            <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
+              <Input
+                type="email"
+                placeholder={newsletter.placeholder}
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+                className="flex-1 rounded-lg border-border bg-white"
+              />
+              <Button type="submit" size="lg" className="shrink-0">
+                {newsletter.buttonText}
+              </Button>
+            </form>
+          )}
         </div>
       </Container>
     </section>

@@ -26,23 +26,21 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              SAI HOLDING LLC was founded with a simple mission: make online shopping easier for
-              families by bringing together quality products across every category in one trusted
-              marketplace. From electronics and home essentials to toys, beauty, and gaming gear —
-              we curate products that deliver real value.
+              GDC ECOM LLC was founded with a simple belief: everyday products should feel beautiful,
+              intentional, and worth reaching for. We curate electronics, home essentials, beauty,
+              and lifestyle goods that bring quiet quality into modern homes and workplaces.
             </p>
             <p className="mt-4">
-              Based in Virginia Beach, Virginia, we work with reliable suppliers to offer fair
-              prices without compromising on quality. Every product in our catalog is selected with
-              care, and our team is dedicated to making your shopping experience smooth from browsing
-              to checkout.
+              Based in Flower Mound, Texas, we work with trusted suppliers to offer thoughtful
+              design at everyday prices. Every product in our catalog is selected with care — and
+              our team is dedicated to making your shopping experience as calm as the products themselves.
             </p>
           </PageSection>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { icon: ShoppingBag, title: "Wide Selection", desc: "13+ categories covering everything your home and family needs." },
+            { icon: ShoppingBag, title: "Wide Selection", desc: "12 categories covering everything your home and family needs." },
             { icon: Award, title: "Trusted Quality", desc: "Every product is carefully vetted for quality, value, and reliability." },
             { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction guarantee." },
             { icon: Check, title: "Easy Shopping", desc: "One marketplace, one checkout — no jumping between multiple stores." },
