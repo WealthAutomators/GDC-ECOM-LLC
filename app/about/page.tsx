@@ -31,7 +31,7 @@ export default function AboutPage() {
               and lifestyle goods that bring quiet quality into modern homes and workplaces.
             </p>
             <p className="mt-4">
-              Based in Flower Mound, Texas, we work with trusted suppliers to offer thoughtful
+              We work with trusted suppliers to offer thoughtful
               design at everyday prices. Every product in our catalog is selected with care — and
               our team is dedicated to making your shopping experience as calm as the products themselves.
             </p>

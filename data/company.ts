@@ -4,13 +4,6 @@ export const company = {
   description:
     "GDC ECOM LLC is a curated online marketplace for electronics, home essentials, beauty, sports gear, and more — thoughtfully selected products that bring quiet quality and everyday value to modern living.",
   email: "gdcecomllc@gmail.com",
-  address: {
-    street: "2609 NAPIER LN",
-    city: "FLOWER MOUND",
-    state: "TX",
-    zip: "75022",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/gdcecomllc",
     facebook: "https://facebook.com/gdcecomllc",

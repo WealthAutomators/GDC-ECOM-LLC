@@ -22,7 +22,7 @@ export function CustomerReviews() {
             Customer Reviews
           </h2>
           <p className="mx-auto mt-3 max-w-md text-muted-foreground">
-            Real stories from people who shop with us.
+            What customers say about the products they use every day.
           </p>
         </div>
 
