@@ -20,7 +20,7 @@ export const testimonials: Testimonial[] = [
     name: "Priya Raman",
     rating: 5,
     text: "Replaced an older one with the Washed Linen Duvet Cover and it's a clear upgrade. Details like the stone-washed for softness and the coconut button closure make it a pleasure to use.",
-    location: "Flower Mound, TX",
+    location: "Denver, CO",
   },
   {
     id: "4",
